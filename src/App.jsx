@@ -15,8 +15,8 @@ function App() {
       <main>
         <Home />
         <About />
-        <Skills />
         <Works />
+        <Skills />
         <Certificates />
         <Contact />
       </main>

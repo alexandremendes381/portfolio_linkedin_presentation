@@ -1,12 +1,17 @@
 export const theme = {
   colors: {
-    primary: 'hsl(0, 0%, 50%)', // Branco puro para destaque principal
-    secondary: 'hsl(0, 0%, 10%)', // Cinza claro para elementos secundários
-    titleColor: 'hsl(0, 0%, 10%)', // Cinza claro para títulos
-    homeTitle: 'hsl(0, 0%, 10%)', // Cinza médio para o título da home
-    textColor: 'hsl(0, 0%, 20%)', // Cinza escuro quase preto para texto
-    bodyColor: 'hsl(0, 0%, 95%)', // Cinza muito claro quase branco para fundo
-    containerColor: 'hsl(0, 0%, 90%)', // Cinza claro para os contêineres
+    primary: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', // Gradiente moderno para destaque principal
+    primarySolid: '#667eea', // Cor sólida para casos específicos
+    secondary: '#f8fafc', // Cinza muito claro para elementos secundários
+    titleColor: '#1e293b', // Azul escuro para títulos
+    homeTitle: '#0f172a', // Azul muito escuro para o título da home
+    textColor: '#475569', // Cinza azulado para texto
+    bodyColor: '#ffffff', // Branco puro para fundo
+    containerColor: '#f1f5f9', // Cinza azulado claro para os contêineres
+    accent: '#3b82f6', // Azul vibrante para acentos
+    success: '#10b981', // Verde para sucessos
+    warning: '#f59e0b', // Amarelo para avisos
+    shadow: 'rgba(0, 0, 0, 0.1)', // Sombra suave
   },
 
   sizes: {

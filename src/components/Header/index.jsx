@@ -18,9 +18,6 @@ const Header = () => {
   return (
     <S.Header>
       <nav className="nav">
-        <p className="name" href="#">
-          <span>[</span>ALEXANDRE DA SILVA MENDES<span>]</span>
-        </p>
         <div className={`nav-menu ${menuMobile ? "open" : ""}`}>
           <ul className="nav-list">
             <li className="nav-item">
