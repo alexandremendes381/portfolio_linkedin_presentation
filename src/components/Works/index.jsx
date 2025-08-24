@@ -151,7 +151,7 @@ const Works = () => {
                     <GithubLogo size={24} />
                   </a>
                   <a 
-                    href="https://tabela-fipe-demo.com" 
+                    href="https://new-table-fipe-xooj.vercel.app/" 
                     target="_blank" 
                     rel="noopener noreferrer"
                   >
