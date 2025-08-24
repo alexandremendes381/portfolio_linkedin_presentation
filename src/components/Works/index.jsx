@@ -172,7 +172,7 @@ const Works = () => {
 
               <S.ProjectDescription>
                 Aplicação para consulta de preços de veículos baseada na Tabela FIPE. 
-                Interface moderna e responsiva com filtros avançados e histórico de pesquisas.
+                Interface moderna e responsiva com filtros.
               </S.ProjectDescription>
 
               <S.ProjectTech>
@@ -227,27 +227,12 @@ const Works = () => {
               </S.ProjectHeader>
 
               <S.ProjectDescription>
-                Sistema completo para gestão de encomendas com dashboard administrativo, 
-                tracking em tempo real e notificações automáticas.
+                Sistema completo para gestão de encomendas.
               </S.ProjectDescription>
 
               <S.ProjectTech>
-                <S.TechTag>Node.js</S.TechTag>
-                <S.TechTag>MongoDB</S.TechTag>
-                <S.TechTag>Express</S.TechTag>
                 <S.TechTag>React</S.TechTag>
               </S.ProjectTech>
-
-              <S.ProjectMetrics>
-                <S.Metric>
-                  <Users size={16} />
-                  <span>500+ usuários</span>
-                </S.Metric>
-                <S.Metric>
-                  <Star size={16} />
-                  <span>4.8/5 rating</span>
-                </S.Metric>
-              </S.ProjectMetrics>
             </S.ProjectContent>
           </S.ProjectCard>
         </S.ProjectsGrid>
