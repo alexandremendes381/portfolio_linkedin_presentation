@@ -34,9 +34,14 @@ const Skills = () => {
     { name: "Python", icon: python, level: 90, description: "Linguagem para IA e desenvolvimento web" },
     { name: "Django", icon: python, level: 85, description: "Framework web Python de alto nível", featured: true },
     { name: "FastAPI", icon: python, level: 85, description: "Framework Python moderno para APIs rápidas", featured: true },
+    { name: "Flask", icon: python, level: 80, description: "Microframework Python leve e flexível" },
     { name: "MySQL", icon: mongodb, level: 88, description: "Sistema de gerenciamento de banco de dados", featured: true },
+    { name: "PostgreSQL", icon: mongodb, level: 85, description: "Banco de dados relacional avançado", featured: true },
+    { name: "MongoDB", icon: mongodb, level: 82, description: "Banco de dados NoSQL" },
+    { name: "SQLAlchemy", icon: python, level: 82, description: "ORM Python para bancos de dados" },
+    { name: "REST APIs", icon: nodejs, level: 90, description: "Design e desenvolvimento de APIs RESTful", featured: true },
     { name: "Inteligência Artificial", icon: python, level: 82, description: "Machine Learning e processamento de dados", featured: true },
-    { name: "MongoDB", icon: mongodb, level: 82, description: "Banco de dados NoSQL" }
+    { name: "Pandas", icon: python, level: 85, description: "Análise e manipulação de dados" }
   ];
 
   const toolsSkills = [
@@ -46,10 +51,29 @@ const Skills = () => {
     { name: "Linux", icon: git, level: 80, description: "Sistema operacional para servidores" },
     { name: "Nginx", icon: git, level: 72, description: "Servidor web e proxy reverso" },
     { name: "AWS", icon: git, level: 70, description: "Serviços de nuvem Amazon", featured: true },
+    { name: "Azure", icon: git, level: 75, description: "Serviços de nuvem Microsoft", featured: true },
+    { name: "CI/CD", icon: git, level: 78, description: "Integração e entrega contínua" },
+    { name: "GitHub Actions", icon: git, level: 80, description: "Automação de workflows", featured: true },
     { name: "VS Code", icon: git, level: 95, description: "Editor de código moderno" },
     { name: "Postman", icon: git, level: 88, description: "Teste e documentação de APIs" },
     { name: "Figma", icon: git, level: 85, description: "Design de interfaces e prototipagem" },
-    { name: "Vercel", icon: git, level: 78, description: "Deploy e hospedagem frontend" }
+    { name: "Vercel", icon: git, level: 78, description: "Deploy e hospedagem frontend" },
+    { name: "Netlify", icon: git, level: 75, description: "Deploy e hospedagem JAMstack" }
+  ];
+
+  const microsoftSkills = [
+    { name: "Power Apps", icon: git, level: 88, description: "Criação de aplicativos empresariais low-code", featured: true },
+    { name: "Power Automate", icon: git, level: 90, description: "Automação de fluxos de trabalho", featured: true },
+    { name: "Power BI", icon: git, level: 85, description: "Análise de dados e dashboards interativos", featured: true },
+    { name: "Microsoft Lists", icon: git, level: 85, description: "Gerenciamento de informações e listas" },
+    { name: "Microsoft Planner", icon: git, level: 87, description: "Planejamento e gestão de tarefas" },
+    { name: "SharePoint", icon: git, level: 82, description: "Colaboração e gestão de documentos", featured: true },
+    { name: "Microsoft Teams", icon: git, level: 90, description: "Comunicação e colaboração empresarial" },
+    { name: "Microsoft 365", icon: git, level: 90, description: "Suite de produtividade empresarial" },
+    { name: "Outlook", icon: git, level: 92, description: "E-mail e calendário corporativo" },
+    { name: "OneDrive", icon: git, level: 88, description: "Armazenamento e sincronização na nuvem" },
+    { name: "Excel Avançado", icon: git, level: 85, description: "Fórmulas, macros e análise de dados" },
+    { name: "Dataverse", icon: git, level: 78, description: "Banco de dados para Power Platform" }
   ];
 
   const SkillCard = ({ skill, category }) => (
@@ -121,6 +145,21 @@ const Skills = () => {
             <S.SkillsList>
               {toolsSkills.map((skill, index) => (
                 <SkillCard key={index} skill={skill} category="tools" />
+              ))}
+            </S.SkillsList>
+          </S.SkillCategory>
+
+          <S.SkillCategory>
+            <S.CategoryHeader>
+              <S.CategoryIcon>🔷</S.CategoryIcon>
+              <S.CategoryTitle>Microsoft Power Platform</S.CategoryTitle>
+              <S.CategoryDescription>
+                Automação, aplicativos low-code e produtividade empresarial
+              </S.CategoryDescription>
+            </S.CategoryHeader>
+            <S.SkillsList>
+              {microsoftSkills.map((skill, index) => (
+                <SkillCard key={index} skill={skill} category="microsoft" />
               ))}
             </S.SkillsList>
           </S.SkillCategory>
