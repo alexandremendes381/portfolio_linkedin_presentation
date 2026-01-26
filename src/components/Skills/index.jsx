@@ -33,6 +33,7 @@ const Skills = () => {
     { name: "Node.js", icon: nodejs, level: 88, description: "Runtime JavaScript server-side" },
     { name: "Python", icon: python, level: 90, description: "Linguagem para IA e desenvolvimento web" },
     { name: "Django", icon: python, level: 85, description: "Framework web Python de alto nível", featured: true },
+    { name: "FastAPI", icon: python, level: 85, description: "Framework Python moderno para APIs rápidas", featured: true },
     { name: "MySQL", icon: mongodb, level: 88, description: "Sistema de gerenciamento de banco de dados", featured: true },
     { name: "Inteligência Artificial", icon: python, level: 82, description: "Machine Learning e processamento de dados", featured: true },
     { name: "MongoDB", icon: mongodb, level: 82, description: "Banco de dados NoSQL" }
