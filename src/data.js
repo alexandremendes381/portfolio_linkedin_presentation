@@ -212,7 +212,7 @@ export const skillGroups = [
   },
   {
     area: "Dados",
-    items: ["PostgreSQL", "pgvector", "Neo4j", "Elasticsearch", "Redis"],
+    items: ["PostgreSQL", "pgvector", "MySQL", "Neo4j", "Elasticsearch", "Redis", "DBeaver"],
   },
   {
     area: "Cloud & DevOps",
