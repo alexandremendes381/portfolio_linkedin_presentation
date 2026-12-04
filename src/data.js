@@ -1,0 +1,237 @@
+import simuladoPro from "./assets/simulado-pro.png";
+
+import cert1 from "./assets/certificado1.png";
+import cert2 from "./assets/certificado2.png";
+import cert3 from "./assets/certificado3.png";
+import cert4 from "./assets/certificado4.png";
+import cert5 from "./assets/certificado5.png";
+import cert6 from "./assets/certificado6.png";
+import cert7 from "./assets/certificado7.png";
+import cert8 from "./assets/certificado8.png";
+import cert9 from "./assets/certificado9.png";
+import cert10 from "./assets/certificado10.png";
+import cert11 from "./assets/certificado11.png";
+import cert12 from "./assets/certificado12.png";
+import cert13 from "./assets/certificado13.png";
+import cert14 from "./assets/certificado14.png";
+import cert15 from "./assets/certificado15.png";
+import cert16 from "./assets/certificado16.png";
+import cert17 from "./assets/certificado17.png";
+import cert18 from "./assets/certificado18.png";
+import cert19 from "./assets/certificado19.png";
+
+export const profile = {
+  name: "Alexandre Mendes",
+  headline: "Software Engineer | Desenvolvedor Full Stack Python & React | IA Generativa",
+  summary:
+    "Desenvolvo produtos SaaS de ponta a ponta: APIs em Python (FastAPI e Django), interfaces em React e Next.js com TypeScript, e recursos de IA generativa com LLMs e RAG. São mais de 5 anos de experiência entre backend, frontend, integrações e infraestrutura em nuvem.",
+  location: "Brasília, DF",
+  availability: "Presencial ou híbrido em Brasília e remoto no Brasil",
+  roles: ["Full Stack", "Backend (Python)", "Frontend (React)"],
+  links: {
+    linkedin: "https://www.linkedin.com/in/alexandre-mendes-8b8473240/",
+    github: "https://github.com/alexandremendes381",
+    instagram: "https://www.instagram.com/alexandremendes381/",
+  },
+};
+
+export const focusAreas = [
+  {
+    title: "Backend Python",
+    text: "APIs assíncronas com FastAPI e Django REST Framework, PostgreSQL, filas com Redis/ARQ e Celery, tempo real com Socket.IO.",
+  },
+  {
+    title: "Frontend React",
+    text: "Aplicações em React, Next.js e Vite com TypeScript, PWA, TanStack Query, Redux e Zustand, painéis com AG Grid.",
+  },
+  {
+    title: "IA Generativa",
+    text: "LLMs (Gemini, OpenAI, Anthropic), RAG com LangChain e LlamaIndex, embeddings, busca semântica e OCR aplicados ao produto.",
+  },
+];
+
+export const experiences = [
+  {
+    company: "FCVC",
+    role: "Software Engineer | Full Stack & AI Engineering",
+    period: "set/2025 – atual",
+    mode: "Remoto",
+    current: true,
+    summary:
+      "Desenvolvimento de ponta a ponta de produtos SaaS com IA: arquitetura, backend, frontend, integrações, extensões de navegador e infraestrutura.",
+    products: [
+      {
+        name: "Partiu Vaga",
+        text: "SaaS de empregabilidade com IA: coleta de vagas em mais de 25 fontes, candidatura automática por extensão Chrome e matching semântico.",
+      },
+      {
+        name: "HireMatch",
+        text: "Plataforma B2B para consultorias de recolocação, com busca de vagas por IA para cada assessorado e painel de empresas.",
+      },
+      {
+        name: "DocPro",
+        text: "Importação e análise de XMLs fiscais e PDFs, com OCR, IA e exportação para Excel e PDF.",
+      },
+      {
+        name: "Headhunters Matching",
+        text: "Projeto para a Blumen: matching entre candidatos e vagas com busca vetorial (pgvector).",
+      },
+    ],
+    stack: [
+      "FastAPI",
+      "PostgreSQL",
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Gemini",
+      "LangChain",
+      "Docker",
+      "AWS",
+      "GitHub Actions",
+    ],
+  },
+  {
+    company: "ProDev Soluti",
+    role: "Fullstack Developer AI/ML",
+    period: "jan/2025 – set/2025",
+    summary:
+      "SimuladoPro: plataforma de estudos com IA para ENEM, vestibulares e concursos. Simulados e flashcards gerados a partir de PDFs, correção de redações e RAG.",
+    stack: ["Next.js", "FastAPI", "LangChain", "LlamaIndex", "OpenAI", "Gemini", "Anthropic", "TanStack Query", "NextAuth"],
+  },
+  {
+    company: "AdviceHealth",
+    role: "Desenvolvedor FullStack",
+    period: "set/2022 – mai/2025",
+    summary: "AdvicePlace, o primeiro marketplace de OPME do Brasil: desenvolvimento de funcionalidades no backend e no frontend.",
+    stack: ["Django REST Framework", "React", "Redux", "Docker"],
+  },
+  {
+    company: "VALEC",
+    role: "Estágio em desenvolvimento web",
+    period: "mai/2021 – set/2022",
+    summary:
+      "Sistemas web internos. Contribuí para reduzir em 40% os erros de entrada de dados e em 35% o tempo de resposta.",
+    stack: ["React", "Redux", "Django REST Framework"],
+  },
+];
+
+export const projects = [
+  {
+    name: "Partiu Vaga",
+    tag: "SaaS · FCVC",
+    featured: true,
+    url: "https://partiuvaga.com.br/",
+    urlLabel: "partiuvaga.com.br",
+    text: "SaaS de empregabilidade com IA. Coleta vagas em mais de 25 fontes com Playwright, candidata automaticamente por uma extensão Chrome MV3 e faz matching semântico entre currículo e vaga com Gemini, LangChain, embeddings e Neo4j.",
+    highlights: [
+      "Backend assíncrono com FastAPI, asyncpg e filas Redis/ARQ",
+      "App React + TypeScript + Vite com PWA e tempo real via Socket.IO",
+      "Pagamentos com Mercado Pago, mensagens com Twilio e observabilidade com OpenTelemetry",
+    ],
+    stack: [
+      "FastAPI",
+      "PostgreSQL",
+      "Redis/ARQ",
+      "React",
+      "TypeScript",
+      "Vite",
+      "PWA",
+      "Socket.IO",
+      "Playwright",
+      "Chrome MV3",
+      "Gemini",
+      "LangChain",
+      "Neo4j",
+      "OpenTelemetry",
+    ],
+  },
+  {
+    name: "HireMatch",
+    tag: "B2B · FCVC",
+    text: "Plataforma para consultorias de recolocação: a IA busca vagas para cada assessorado, o painel de empresas organiza o trabalho dos consultores e uma extensão coleta vagas do LinkedIn e do Glassdoor.",
+    stack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "IA generativa", "Extensão Chrome"],
+  },
+  {
+    name: "SimuladoPro",
+    tag: "EdTech · ProDev Soluti",
+    url: "https://simuladopro.com.br/",
+    urlLabel: "simuladopro.com.br",
+    image: simuladoPro,
+    text: "Plataforma de estudos com IA para ENEM, vestibulares e concursos: simulados e flashcards gerados de PDFs, correção de redações e RAG.",
+    stack: ["Next.js", "FastAPI", "LangChain", "LlamaIndex", "OpenAI", "Gemini", "Anthropic", "TanStack Query", "NextAuth"],
+  },
+  {
+    name: "DocPro",
+    tag: "Produto · FCVC",
+    text: "Importação e análise de XMLs fiscais e PDFs, com OCR e Gemini para extrair dados, grades com AG Grid e exportação para Excel e PDF.",
+    stack: ["Next.js", "FastAPI", "OCR", "Gemini", "AG Grid"],
+  },
+  {
+    name: "AdvicePlace",
+    tag: "Marketplace · AdviceHealth",
+    text: "O primeiro marketplace de OPME do Brasil, desenvolvido com API em Django REST Framework e frontend em React com Redux.",
+    stack: ["Django REST Framework", "React", "Redux", "Docker"],
+  },
+  {
+    name: "Assistente RAG",
+    tag: "Projeto pessoal",
+    text: "Assistente de perguntas e respostas sobre documentos com RAG: indexação no Elasticsearch, respostas com Gemini e rastreamento no LangSmith.",
+    stack: ["FastAPI", "Elasticsearch", "Gemini", "LangSmith"],
+  },
+  {
+    name: "Headhunters Matching",
+    tag: "Cliente Blumen · FCVC",
+    text: "Desenvolvido pela FCVC para a Blumen: matching entre candidatos e vagas com busca vetorial no pgvector, processamento assíncrono com Celery e frontend em Next.js.",
+    stack: ["FastAPI", "pgvector", "Celery", "Next.js", "Zustand", "React Query"],
+  },
+];
+
+export const skillGroups = [
+  {
+    area: "Backend",
+    items: ["Python", "FastAPI", "Django REST Framework", "asyncpg", "Celery", "Redis/ARQ", "Socket.IO", "Playwright", "APIs REST"],
+  },
+  {
+    area: "Frontend",
+    items: ["React", "Next.js", "TypeScript", "JavaScript", "Vite", "PWA", "TanStack Query", "Redux", "Zustand", "NextAuth", "AG Grid"],
+  },
+  {
+    area: "IA Generativa",
+    items: ["LLMs", "RAG", "LangChain", "LlamaIndex", "Gemini", "OpenAI", "Anthropic", "Embeddings", "Busca semântica", "LangSmith", "OCR"],
+  },
+  {
+    area: "Dados",
+    items: ["PostgreSQL", "pgvector", "Neo4j", "Elasticsearch", "Redis"],
+  },
+  {
+    area: "Cloud & DevOps",
+    items: ["Docker", "AWS ECS Fargate", "ECR", "EC2", "S3", "CloudWatch", "Secrets Manager", "Railway", "GitHub Actions", "OpenTelemetry"],
+  },
+  {
+    area: "Integrações",
+    items: ["Mercado Pago", "Twilio", "Extensões Chrome (MV3)", "Exportação Excel/PDF"],
+  },
+];
+
+export const certificates = [
+  { img: cert15, name: "TypeScript na prática: implemente um projeto completo", org: "Alura", year: "2025", link: "https://cursos.alura.com.br/certificate/82abff97-a4f7-4f16-9cb4-7e62858d4a33" },
+  { img: cert18, name: "React Query: gerenciando HTTP state", org: "Alura", year: "2024", link: "https://cursos.alura.com.br/certificate/e36ed7a4-c447-48e7-8a52-84ec9c4b2195" },
+  { img: cert14, name: "React Query: manipulando interações com mutations", org: "Alura", year: "2024", link: "https://cursos.alura.com.br/certificate/7b61e289-af6c-4f97-91af-ad20f7613715" },
+  { img: cert16, name: "Amazon Lightsail: descomplicando a nuvem", org: "Alura", year: "2024", link: "https://cursos.alura.com.br/certificate/50449f2e-7d1e-4b1d-b71a-6faca48580f3" },
+  { img: cert19, name: "HTML e CSS: ambientes de desenvolvimento, estrutura de arquivos e tags", org: "Alura", year: "2024", link: "https://cursos.alura.com.br/certificate/841986a5-5792-4b6d-999f-741cf729bc94" },
+  { img: cert17, name: "Lógica de programação: explore funções e listas", org: "Alura", year: "2024", link: "https://cursos.alura.com.br/certificate/631c7c89-6906-4256-a9d3-ebdfe2461933" },
+  { img: cert11, name: "Supervised Machine Learning: Regression", org: "Coursera", year: "2022" },
+  { img: cert12, name: "Exploratory Data Analysis for Machine Learning", org: "Coursera" },
+  { img: cert8, name: "Python Data Structures", org: "Coursera", year: "2022" },
+  { img: cert9, name: "Python Functions, Files, and Dictionaries", org: "Coursera" },
+  { img: cert7, name: "Python Classes and Inheritance", org: "Coursera" },
+  { img: cert4, name: "Data Collection and Processing with Python", org: "Coursera" },
+  { img: cert10, name: "Using Python to Access Web Data", org: "Coursera" },
+  { img: cert6, name: "Python Basics", org: "Coursera" },
+  { img: cert5, name: "Programming for Everybody (Getting Started with Python)", org: "Coursera" },
+  { img: cert1, name: "Crie um site simples usando HTML, CSS e JavaScript", org: "Fundação Bradesco", year: "2023" },
+  { img: cert3, name: "Desenvolvendo aplicações mobile com Android Studio", org: "Fundação Bradesco", year: "2024" },
+  { img: cert2, name: "Fundamentos de TI: hardware e software", org: "Fundação Bradesco", year: "2024" },
+  { img: cert13, name: "Segurança em tecnologia da informação", org: "Fundação Bradesco", year: "2024" },
+  { name: "LGPD: Lei Geral de Proteção de Dados", org: "Outras" },
+];
