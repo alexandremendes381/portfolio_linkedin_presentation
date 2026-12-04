@@ -216,7 +216,7 @@ function Projects() {
       <SectionHead
         eyebrow="Projetos"
         title="O que eu construí"
-        text="Produtos em produção, projetos para clientes e projetos pessoais, com a stack real de cada um."
+        text="Produtos em produção e projetos para clientes, com a stack real de cada um."
       />
       <div className="projects">
         {projects.map((p) => (

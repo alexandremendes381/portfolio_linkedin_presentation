@@ -174,8 +174,8 @@ export const projects = [
   },
   {
     name: "Assistente RAG",
-    tag: "Projeto pessoal",
-    text: "Assistente de perguntas e respostas sobre documentos com RAG: indexação no Elasticsearch, respostas com Gemini e rastreamento no LangSmith.",
+    tag: "Projeto para cliente",
+    text: "Desenvolvido para uma empresa cliente: assistente de perguntas e respostas sobre documentos com RAG, com indexação no Elasticsearch, respostas com Gemini e rastreamento no LangSmith.",
     stack: ["FastAPI", "Elasticsearch", "Gemini", "LangSmith"],
   },
   {
