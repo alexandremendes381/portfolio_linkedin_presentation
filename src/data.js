@@ -120,8 +120,8 @@ export const projects = [
     name: "Partiu Vaga",
     tag: "SaaS · FCVC",
     featured: true,
-    url: "https://partiuvaga.com.br/",
-    urlLabel: "partiuvaga.com.br",
+    url: "https://www.partiuvaga.com.br/",
+    urlLabel: "www.partiuvaga.com.br",
     text: "SaaS de empregabilidade com IA. Coleta vagas em mais de 25 fontes com Playwright, candidata automaticamente pelas extensões para Chrome (MV3) e Firefox e faz matching semântico entre currículo e vaga com Gemini, LangChain, embeddings e Neo4j.",
     highlights: [
       "Backend assíncrono com FastAPI, asyncpg e filas Redis/ARQ",
