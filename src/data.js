@@ -62,7 +62,7 @@ export const experiences = [
     products: [
       {
         name: "Partiu Vaga",
-        text: "SaaS de empregabilidade com IA: coleta de vagas em mais de 25 fontes, candidatura automática por extensão Chrome e matching semântico.",
+        text: "SaaS de empregabilidade com IA: coleta de vagas em mais de 25 fontes, candidatura automática por extensões para Chrome e Firefox e matching semântico.",
       },
       {
         name: "HireMatch",
@@ -122,7 +122,7 @@ export const projects = [
     featured: true,
     url: "https://partiuvaga.com.br/",
     urlLabel: "partiuvaga.com.br",
-    text: "SaaS de empregabilidade com IA. Coleta vagas em mais de 25 fontes com Playwright, candidata automaticamente por uma extensão Chrome MV3 e faz matching semântico entre currículo e vaga com Gemini, LangChain, embeddings e Neo4j.",
+    text: "SaaS de empregabilidade com IA. Coleta vagas em mais de 25 fontes com Playwright, candidata automaticamente pelas extensões para Chrome (MV3) e Firefox e faz matching semântico entre currículo e vaga com Gemini, LangChain, embeddings e Neo4j.",
     highlights: [
       "Backend assíncrono com FastAPI, asyncpg e filas Redis/ARQ",
       "App React + TypeScript + Vite com PWA e tempo real via Socket.IO",
@@ -138,7 +138,8 @@ export const projects = [
       "PWA",
       "Socket.IO",
       "Playwright",
-      "Chrome MV3",
+      "Extensão Chrome",
+      "Extensão Firefox",
       "Gemini",
       "LangChain",
       "Neo4j",
@@ -209,7 +210,7 @@ export const skillGroups = [
   },
   {
     area: "Integrações",
-    items: ["Mercado Pago", "Twilio", "Extensões Chrome (MV3)", "Exportação Excel/PDF"],
+    items: ["Mercado Pago", "Twilio", "Extensões Chrome (MV3) e Firefox", "Exportação Excel/PDF"],
   },
 ];
 
