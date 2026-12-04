@@ -132,7 +132,8 @@ export const projects = [
       "Extensão Firefox para Android (Partiu Vaga Mobile), conectada à conta sem pedir a senha de novo",
       "Backend assíncrono com FastAPI, asyncpg e filas Redis/ARQ",
       "App React + TypeScript + Vite com PWA e tempo real via Socket.IO",
-      "Pagamentos com Mercado Pago, mensagens com Twilio e observabilidade com OpenTelemetry",
+      "Pagamentos com Mercado Pago e Stripe: PaymentIntent, webhook com assinatura verificada, planos, upgrade de plano, add-ons e moedas",
+      "Mensagens com Twilio e observabilidade com OpenTelemetry",
     ],
     stack: [
       "FastAPI",
@@ -149,6 +150,8 @@ export const projects = [
       "Gemini",
       "LangChain",
       "Neo4j",
+      "Mercado Pago",
+      "Stripe",
       "OpenTelemetry",
     ],
   },
@@ -217,7 +220,7 @@ export const skillGroups = [
   },
   {
     area: "Integrações",
-    items: ["Mercado Pago", "Twilio", "Extensões Chrome (MV3) e Firefox (Android)", "Exportação Excel/PDF"],
+    items: ["Mercado Pago", "Stripe", "Twilio", "Extensões Chrome (MV3) e Firefox (Android)", "Exportação Excel/PDF"],
   },
 ];
 

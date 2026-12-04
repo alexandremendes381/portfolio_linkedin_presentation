@@ -10,7 +10,9 @@ import {
   MapPin,
   X,
 } from "@phosphor-icons/react";
-import avatar from "./assets/male_user.svg";
+import capa1584 from "./assets/capa-1584.webp";
+import capa3168 from "./assets/capa-3168.webp";
+import fotoPerfil from "./assets/foto-perfil.webp";
 import Contact from "./Contact";
 import { certificates, experiences, focusAreas, profile, projects, skillGroups } from "./data";
 
@@ -92,7 +94,27 @@ function Header() {
 
 function Hero() {
   return (
-    <section id="inicio" className="hero wrap">
+    <section id="inicio" className="wrap hero-wrap">
+      <div className="cover">
+        <img
+          className="cover__img"
+          src={capa1584}
+          srcSet={`${capa1584} 1584w, ${capa3168} 3168w`}
+          sizes="(max-width: 1680px) 100vw, 1680px"
+          width="1584"
+          height="396"
+          alt="Capa do perfil: Software Engineer · Full Stack, Python & React + IA Generativa. Do banco de dados à interface: produtos SaaS completos, da arquitetura ao deploy."
+          fetchpriority="high"
+        />
+        <img
+          className="cover__photo"
+          src={fotoPerfil}
+          width="400"
+          height="400"
+          alt="Foto de Alexandre Mendes sorrindo, de barba, com blazer escuro e cachecol"
+        />
+      </div>
+      <div className="hero">
       <div className="hero__main">
         <span className="status">
           <span className="status__dot" aria-hidden="true" />
@@ -120,9 +142,6 @@ function Hero() {
       </div>
 
       <aside className="profile-card">
-        <div className="profile-card__photo">
-          <img src={avatar} alt="Alexandre Mendes" width="160" height="160" />
-        </div>
         <dl className="facts">
           <div>
             <dt>Experiência</dt>
@@ -148,6 +167,7 @@ function Hero() {
           </div>
         </dl>
       </aside>
+      </div>
     </section>
   );
 }
