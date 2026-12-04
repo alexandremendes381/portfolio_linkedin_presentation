@@ -189,12 +189,7 @@ export const projects = [
     name: "Headhunters Matching",
     tag: "FCVC · Blumen · nov/2026 – atual",
     status: "Em desenvolvimento",
-    text: "Plataforma que conecta profissionais a headhunters, desenvolvida pela FCVC para a Blumen.",
-    highlights: [
-      "Importação de planilhas de headhunters com mapeamento automático de colunas e tratamento de duplicados",
-      "Currículos em PDF/DOCX interpretados por IA (Anthropic), com fallback determinístico",
-      "Matching com score de 0 a 100 em 7 critérios ponderados, com embeddings OpenAI e pgvector",
-    ],
+    text: "Plataforma que conecta profissionais a headhunters: importa planilhas de headhunters, interpreta currículos em PDF/DOCX com IA (Anthropic, com fallback determinístico) e calcula um score de 0 a 100 em 7 critérios ponderados, com embeddings OpenAI e pgvector.",
     stack: ["FastAPI", "PostgreSQL", "pgvector", "Redis/Celery", "Anthropic", "OpenAI", "Next.js 15", "React 19", "TypeScript", "Tailwind", "TanStack Query", "Zustand", "Zod"],
   },
 ];
