@@ -74,7 +74,7 @@ export const experiences = [
       },
       {
         name: "Headhunters Matching",
-        text: "Para a Blumen, em desenvolvimento: importação de planilhas de headhunters, leitura de currículos por IA e matching com score.",
+        text: "Em desenvolvimento na FCVC: importação de planilhas de headhunters, leitura de currículos por IA e matching com score.",
       },
       {
         name: "Assistente RAG",
@@ -187,7 +187,7 @@ export const projects = [
   },
   {
     name: "Headhunters Matching",
-    tag: "FCVC · Blumen · nov/2026 – atual",
+    tag: "FCVC · nov/2026 – atual",
     status: "Em desenvolvimento",
     text: "Plataforma que conecta profissionais a headhunters: importa planilhas de headhunters, interpreta currículos em PDF/DOCX com IA (Anthropic, com fallback determinístico) e calcula um score de 0 a 100 em 7 critérios ponderados, com embeddings OpenAI e pgvector.",
     stack: ["FastAPI", "PostgreSQL", "pgvector", "Redis/Celery", "Anthropic", "OpenAI", "Next.js 15", "React 19", "TypeScript", "Tailwind", "TanStack Query", "Zustand", "Zod"],
