@@ -212,6 +212,18 @@ h3 {
   font-weight: 600;
 }
 
+.badge--warn {
+  background: #fff4e0;
+  color: #9a5b00;
+}
+
+.project__tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -541,7 +553,7 @@ h3 {
 
 .products {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
   gap: 10px;
 }
 

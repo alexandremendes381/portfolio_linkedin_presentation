@@ -29,7 +29,7 @@ export const profile = {
   availability: "Presencial ou híbrido em Brasília e remoto no Brasil",
   roles: ["Full Stack", "Backend (Python)", "Frontend (React)"],
   links: {
-    linkedin: "https://www.linkedin.com/in/alexandre-mendes-8b8473240/",
+    linkedin: "https://www.linkedin.com/in/alexandremendes-dev/",
     github: "https://github.com/alexandremendes381",
     instagram: "https://www.instagram.com/alexandremendes381/",
   },
@@ -74,7 +74,11 @@ export const experiences = [
       },
       {
         name: "Headhunters Matching",
-        text: "Projeto para a Blumen: matching entre candidatos e vagas com busca vetorial (pgvector).",
+        text: "Para a Blumen, em desenvolvimento: importação de planilhas de headhunters, leitura de currículos por IA e matching com score.",
+      },
+      {
+        name: "Assistente RAG",
+        text: "Perguntas e respostas sobre documentos com RAG, Elasticsearch e Gemini.",
       },
     ],
     stack: [
@@ -122,8 +126,10 @@ export const projects = [
     featured: true,
     url: "https://www.partiuvaga.com.br/",
     urlLabel: "www.partiuvaga.com.br",
-    text: "SaaS de empregabilidade com IA. Coleta vagas em mais de 25 fontes com Playwright, candidata automaticamente pelas extensões para Chrome (MV3) e Firefox e faz matching semântico entre currículo e vaga com Gemini, LangChain, embeddings e Neo4j.",
+    text: "SaaS de empregabilidade com IA. Coleta vagas em mais de 25 fontes com Playwright, candidata automaticamente por extensões de navegador e faz matching semântico entre currículo e vaga com Gemini, LangChain, embeddings e Neo4j.",
     highlights: [
+      "Extensão Chrome (Manifest V3) de candidatura automática no LinkedIn, Gupy, Indeed e Glassdoor",
+      "Extensão Firefox para Android (Partiu Vaga Mobile), conectada à conta sem pedir a senha de novo",
       "Backend assíncrono com FastAPI, asyncpg e filas Redis/ARQ",
       "App React + TypeScript + Vite com PWA e tempo real via Socket.IO",
       "Pagamentos com Mercado Pago, mensagens com Twilio e observabilidade com OpenTelemetry",
@@ -139,7 +145,7 @@ export const projects = [
       "Socket.IO",
       "Playwright",
       "Extensão Chrome",
-      "Extensão Firefox",
+      "Extensão Firefox (Android)",
       "Gemini",
       "LangChain",
       "Neo4j",
@@ -175,15 +181,21 @@ export const projects = [
   },
   {
     name: "Assistente RAG",
-    tag: "Projeto para cliente",
-    text: "Desenvolvido para uma empresa cliente: assistente de perguntas e respostas sobre documentos com RAG, com indexação no Elasticsearch, respostas com Gemini e rastreamento no LangSmith.",
+    tag: "FCVC · jun/2026",
+    text: "Assistente de perguntas e respostas sobre documentos com RAG, com indexação no Elasticsearch, respostas com Gemini e rastreamento no LangSmith.",
     stack: ["FastAPI", "Elasticsearch", "Gemini", "LangSmith"],
   },
   {
     name: "Headhunters Matching",
-    tag: "Cliente Blumen · FCVC",
-    text: "Desenvolvido pela FCVC para a Blumen: matching entre candidatos e vagas com busca vetorial no pgvector, processamento assíncrono com Celery e frontend em Next.js.",
-    stack: ["FastAPI", "pgvector", "Celery", "Next.js", "Zustand", "React Query"],
+    tag: "FCVC · Blumen · nov/2026 – atual",
+    status: "Em desenvolvimento",
+    text: "Plataforma que conecta profissionais a headhunters, desenvolvida pela FCVC para a Blumen.",
+    highlights: [
+      "Importação de planilhas de headhunters com mapeamento automático de colunas e tratamento de duplicados",
+      "Currículos em PDF/DOCX interpretados por IA (Anthropic), com fallback determinístico",
+      "Matching com score de 0 a 100 em 7 critérios ponderados, com embeddings OpenAI e pgvector",
+    ],
+    stack: ["FastAPI", "PostgreSQL", "pgvector", "Redis/Celery", "Anthropic", "OpenAI", "Next.js 15", "React 19", "TypeScript", "Tailwind", "TanStack Query", "Zustand", "Zod"],
   },
 ];
 
@@ -194,7 +206,7 @@ export const skillGroups = [
   },
   {
     area: "Frontend",
-    items: ["React", "Next.js", "TypeScript", "JavaScript", "Vite", "PWA", "TanStack Query", "Redux", "Zustand", "NextAuth", "AG Grid"],
+    items: ["React", "Next.js", "TypeScript", "JavaScript", "Vite", "PWA", "TanStack Query", "Redux", "Zustand", "Zod", "Tailwind", "NextAuth", "AG Grid"],
   },
   {
     area: "IA Generativa",
@@ -210,7 +222,7 @@ export const skillGroups = [
   },
   {
     area: "Integrações",
-    items: ["Mercado Pago", "Twilio", "Extensões Chrome (MV3) e Firefox", "Exportação Excel/PDF"],
+    items: ["Mercado Pago", "Twilio", "Extensões Chrome (MV3) e Firefox (Android)", "Exportação Excel/PDF"],
   },
 ];
 

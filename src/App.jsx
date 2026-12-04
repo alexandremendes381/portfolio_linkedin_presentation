@@ -228,7 +228,10 @@ function Projects() {
             )}
             <div className="project__body">
               <div className="project__top">
-                <span className="tag">{p.tag}</span>
+                <span className="project__tags">
+                  <span className="tag">{p.tag}</span>
+                  {p.status && <span className="badge badge--warn">{p.status}</span>}
+                </span>
                 {p.url && (
                   <a href={p.url} target="_blank" rel="noreferrer" className="link-pill">
                     {p.urlLabel} <ArrowUpRight size={14} weight="bold" />
