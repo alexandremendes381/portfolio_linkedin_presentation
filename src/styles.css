@@ -633,8 +633,20 @@ h3 {
   place-items: center;
 }
 
+/* o print preenche a área mesmo quando o card ao lado deixa a linha mais alta (sem faixa cinza vazia) */
+.project--media:not(.project--featured) .project__shot {
+  place-items: stretch;
+}
+
+.project--media:not(.project--featured) .project__shot img {
+  height: 100%;
+  object-fit: cover;
+  object-position: left top;
+}
+
 /* destaque com print: imagem no topo, larga, e o texto embaixo (o card é alto por causa da lista) */
 .project--featured.project--media {
+  grid-column: 1 / -1; /* largura toda: nenhum card fica esticado ao lado dele */
   display: flex;
   flex-direction: column;
 }
@@ -644,7 +656,7 @@ h3 {
 }
 
 .project--featured.project--media .project__shot img {
-  max-height: 360px;
+  max-height: 420px;
   object-fit: cover;
   object-position: top;
 }

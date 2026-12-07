@@ -187,8 +187,14 @@ export const projects = [
   {
     name: "AdvicePlace",
     tag: "Marketplace · AdviceHealth",
-    text: "O primeiro marketplace de OPME do Brasil, desenvolvido com API em Django REST Framework e frontend em React com Redux.",
-    stack: ["Django REST Framework", "React", "Redux", "Docker"],
+    text: "Desenvolvimento full stack no primeiro marketplace de OPME (órteses, próteses e materiais especiais) do Brasil, que conecta operadoras de saúde suplementar a fornecedores e fabricantes de todo o país com tabelas de preços pré-negociadas.",
+    highlights: [
+      "APIs REST com Django REST Framework, com regras de negócio complexas e integridade dos dados",
+      "Interfaces responsivas em React com Redux, consumo de APIs com Axios e validação de formulários com Yup",
+      "Integração entre backend e frontend e otimização de performance, com respostas mais rápidas",
+      "Ambientes em Docker, versionamento com Git e trabalho em equipe ágil, com sprints e entregas contínuas",
+    ],
+    stack: ["Python", "Django", "Django REST Framework", "React", "Redux", "JavaScript", "Axios", "Yup", "Docker", "Git"],
   },
   {
     name: "Assistente RAG",
