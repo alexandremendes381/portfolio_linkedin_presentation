@@ -70,7 +70,7 @@ export const experiences = [
       },
       {
         name: "HireMatch",
-        text: "Plataforma de IA para consultorias de recolocação: busca vagas em 14 portais, calcula a compatibilidade com cada currículo e acompanha as candidaturas até a contratação.",
+        text: "Plataforma de IA para consultorias de recolocação: busca vagas em mais de 40 portais, calcula a compatibilidade com cada currículo e acompanha as candidaturas até a contratação.",
       },
       {
         name: "DocPro",
@@ -175,9 +175,9 @@ export const projects = [
     url: "https://www.hirematch.com.br/",
     urlLabel: "www.hirematch.com.br",
     image: hireMatch,
-    text: "Plataforma de IA para consultorias de recolocação. Busca vagas para cada assessorado em 14 portais de emprego e num buscador próprio, dá a cada vaga uma nota de compatibilidade com o currículo e acompanha as candidaturas num Kanban até a contratação.",
+    text: "Plataforma de IA para consultorias de recolocação. Busca vagas para cada assessorado em mais de 40 portais de emprego e num buscador próprio, dá a cada vaga uma nota de compatibilidade com o currículo e acompanha as candidaturas num Kanban até a contratação.",
     highlights: [
-      "Busca automática no LinkedIn, Indeed, Glassdoor, Gupy, Catho, InfoJobs e mais 8 portais",
+      "Busca automática no LinkedIn, Indeed, Glassdoor, Gupy, Catho, InfoJobs e dezenas de outros portais (mais de 40 no total)",
       "Super Buscador próprio, com mais de 2 milhões de vagas indexadas de sites de empresas e ATS",
       "Vaga IA: monta o perfil ideal a partir da descrição da vaga e ranqueia os candidatos compatíveis",
       "Importação e análise de currículos, dashboard de matches, processos seletivos e relatórios",
