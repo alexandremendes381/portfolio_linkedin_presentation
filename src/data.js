@@ -1,5 +1,6 @@
 import simuladoPro from "./assets/simulado-pro.png";
 import partiuVaga from "./assets/partiu-vaga.png";
+import hireMatch from "./assets/hirematch.png";
 
 import cert1 from "./assets/certificado1.png";
 import cert2 from "./assets/certificado2.png";
@@ -162,6 +163,7 @@ export const projects = [
     tag: "B2B · FCVC",
     url: "https://www.hirematch.com.br/",
     urlLabel: "www.hirematch.com.br",
+    image: hireMatch,
     text: "Plataforma para consultorias de recolocação: a IA busca vagas para cada assessorado, o painel de empresas organiza o trabalho dos consultores e uma extensão coleta vagas do LinkedIn e do Glassdoor.",
     stack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "IA generativa", "Extensão Chrome"],
   },
