@@ -70,7 +70,7 @@ export const experiences = [
       },
       {
         name: "HireMatch",
-        text: "Plataforma B2B para consultorias de recolocação, com busca de vagas por IA para cada assessorado e painel de empresas.",
+        text: "Plataforma de IA para consultorias de recolocação: busca vagas em 14 portais, calcula a compatibilidade com cada currículo e acompanha as candidaturas até a contratação.",
       },
       {
         name: "DocPro",
@@ -175,8 +175,14 @@ export const projects = [
     url: "https://www.hirematch.com.br/",
     urlLabel: "www.hirematch.com.br",
     image: hireMatch,
-    text: "Plataforma para consultorias de recolocação: a IA busca vagas para cada assessorado, o painel de empresas organiza o trabalho dos consultores e uma extensão coleta vagas do LinkedIn e do Glassdoor.",
-    stack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "IA generativa", "Extensão Chrome"],
+    text: "Plataforma de IA para consultorias de recolocação. Busca vagas para cada assessorado em 14 portais de emprego e num buscador próprio, dá a cada vaga uma nota de compatibilidade com o currículo e acompanha as candidaturas num Kanban até a contratação.",
+    highlights: [
+      "Busca automática no LinkedIn, Indeed, Glassdoor, Gupy, Catho, InfoJobs e mais 8 portais",
+      "Super Buscador próprio, com mais de 2 milhões de vagas indexadas de sites de empresas e ATS",
+      "Vaga IA: monta o perfil ideal a partir da descrição da vaga e ranqueia os candidatos compatíveis",
+      "Importação e análise de currículos, dashboard de matches, processos seletivos e relatórios",
+    ],
+    stack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "IA generativa"],
   },
   {
     name: "SimuladoPro",
