@@ -102,9 +102,18 @@ export const experiences = [
     company: "ProDev Soluti",
     role: "Fullstack Developer AI/ML",
     period: "jan/2025 – set/2025",
-    summary:
-      "SimuladoPro: plataforma de estudos com IA para ENEM, vestibulares e concursos. Simulados e flashcards gerados a partir de PDFs, correção de redações e RAG. RedaçãoPro: correção de redações do ENEM por IA, na web e no app Android.",
-    stack: ["Next.js", "FastAPI", "LangChain", "LlamaIndex", "OpenAI", "Gemini", "Anthropic", "TanStack Query", "NextAuth"],
+    summary: "Desenvolvimento full stack de produtos EdTech com IA para quem estuda para o ENEM, vestibulares e concursos.",
+    products: [
+      {
+        name: "SimuladoPro",
+        text: "Plataforma de estudos com IA: simulados e flashcards gerados a partir de PDFs, correção de redações e RAG.",
+      },
+      {
+        name: "RedaçãoPro",
+        text: "Correção de redações do ENEM por IA, na web e no app Android, com nota por competência e orientações para o próximo texto.",
+      },
+    ],
+    stack: ["Next.js", "FastAPI", "LangChain", "LlamaIndex", "OpenAI", "Gemini", "Anthropic", "TanStack Query", "NextAuth", "App Android"],
   },
   {
     company: "AdviceHealth",
