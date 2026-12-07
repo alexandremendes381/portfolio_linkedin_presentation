@@ -1219,3 +1219,9 @@ h3 {
     transition: none !important;
   }
 }
+
+.project__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

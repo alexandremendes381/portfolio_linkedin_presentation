@@ -243,7 +243,7 @@ function Projects() {
           <article key={p.name} className={`card project${p.featured ? " project--featured" : ""}${p.image ? " project--media" : ""}`}>
             {p.image && (
               <div className="project__shot">
-                <img src={p.image} alt={`Tela do ${p.name}`} loading="lazy" />
+                <img src={p.image} alt={`Tela do ${p.name}`} loading="lazy" style={p.imagePosition ? { objectPosition: p.imagePosition } : undefined} />
               </div>
             )}
             <div className="project__body">
@@ -252,10 +252,19 @@ function Projects() {
                   <span className="tag">{p.tag}</span>
                   {p.status && <span className="badge badge--warn">{p.status}</span>}
                 </span>
-                {p.url && (
-                  <a href={p.url} target="_blank" rel="noreferrer" className="link-pill">
-                    {p.urlLabel} <ArrowUpRight size={14} weight="bold" />
-                  </a>
+                {(p.url || p.extraLinks) && (
+                  <span className="project__links">
+                    {p.url && (
+                      <a href={p.url} target="_blank" rel="noreferrer" className="link-pill">
+                        {p.urlLabel} <ArrowUpRight size={14} weight="bold" />
+                      </a>
+                    )}
+                    {p.extraLinks?.map((l) => (
+                      <a key={l.url} href={l.url} target="_blank" rel="noreferrer" className="link-pill">
+                        {l.label} <ArrowUpRight size={14} weight="bold" />
+                      </a>
+                    ))}
+                  </span>
                 )}
               </div>
               <h3>{p.name}</h3>

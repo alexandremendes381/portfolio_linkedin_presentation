@@ -2,6 +2,7 @@ import simuladoPro from "./assets/simulado-pro.png";
 import partiuVaga from "./assets/partiu-vaga.png";
 import hireMatch from "./assets/hirematch.png";
 import docPro from "./assets/docpro.jpg";
+import redacaoPro from "./assets/redacaopro.jpg";
 
 import cert1 from "./assets/certificado1.png";
 import cert2 from "./assets/certificado2.png";
@@ -102,7 +103,7 @@ export const experiences = [
     role: "Fullstack Developer AI/ML",
     period: "jan/2025 – set/2025",
     summary:
-      "SimuladoPro: plataforma de estudos com IA para ENEM, vestibulares e concursos. Simulados e flashcards gerados a partir de PDFs, correção de redações e RAG.",
+      "SimuladoPro: plataforma de estudos com IA para ENEM, vestibulares e concursos. Simulados e flashcards gerados a partir de PDFs, correção de redações e RAG. RedaçãoPro: correção de redações do ENEM por IA, na web e no app Android.",
     stack: ["Next.js", "FastAPI", "LangChain", "LlamaIndex", "OpenAI", "Gemini", "Anthropic", "TanStack Query", "NextAuth"],
   },
   {
@@ -176,6 +177,17 @@ export const projects = [
     image: simuladoPro,
     text: "Plataforma de estudos com IA para ENEM, vestibulares e concursos: simulados e flashcards gerados de PDFs, correção de redações e RAG.",
     stack: ["Next.js", "FastAPI", "LangChain", "LlamaIndex", "OpenAI", "Gemini", "Anthropic", "TanStack Query", "NextAuth"],
+  },
+  {
+    name: "RedaçãoPro",
+    tag: "EdTech · ProDev Soluti",
+    url: "https://redacaopro.com/",
+    urlLabel: "redacaopro.com",
+    extraLinks: [{ url: "https://play.google.com/store/apps/details?id=com.redacaopro&hl=pt_BR", label: "Google Play" }],
+    image: redacaoPro,
+    imagePosition: "center",
+    text: "Correção de redações do ENEM com IA, na web e no app Android: o aluno escreve, envia e em poucos minutos recebe a nota de cada uma das 5 competências, com orientações objetivas do que melhorar no próximo texto.",
+    stack: ["Next.js", "React", "IA generativa", "App Android"],
   },
   {
     name: "DocPro",
