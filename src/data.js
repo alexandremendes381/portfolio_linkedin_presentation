@@ -1,6 +1,7 @@
 import simuladoPro from "./assets/simulado-pro.png";
 import partiuVaga from "./assets/partiu-vaga.png";
 import hireMatch from "./assets/hirematch.png";
+import docPro from "./assets/docpro.jpg";
 
 import cert1 from "./assets/certificado1.png";
 import cert2 from "./assets/certificado2.png";
@@ -179,6 +180,7 @@ export const projects = [
   {
     name: "DocPro",
     tag: "Produto · FCVC",
+    image: docPro,
     text: "Importação e análise de XMLs fiscais e PDFs, com OCR e Gemini para extrair dados, grades com AG Grid e exportação para Excel e PDF.",
     stack: ["Next.js", "FastAPI", "OCR", "Gemini", "AG Grid"],
   },
