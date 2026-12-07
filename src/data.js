@@ -1,4 +1,5 @@
 import simuladoPro from "./assets/simulado-pro.png";
+import partiuVaga from "./assets/partiu-vaga.png";
 
 import cert1 from "./assets/certificado1.png";
 import cert2 from "./assets/certificado2.png";
@@ -74,7 +75,7 @@ export const experiences = [
       },
       {
         name: "Headhunters Matching",
-        text: "Em desenvolvimento na FCVC: importação de planilhas de headhunters, leitura de currículos por IA e matching com score.",
+        text: "Projeto da FCVC: importação de planilhas de headhunters, leitura de currículos por IA, matching com score e envio dos currículos por e-mail.",
       },
       {
         name: "Assistente RAG",
@@ -126,6 +127,7 @@ export const projects = [
     featured: true,
     url: "https://www.partiuvaga.com.br/",
     urlLabel: "www.partiuvaga.com.br",
+    image: partiuVaga,
     text: "SaaS de empregabilidade com IA. Coleta vagas em mais de 25 fontes com Playwright, candidata automaticamente por extensões de navegador e faz matching semântico entre currículo e vaga com Gemini, LangChain, embeddings e Neo4j.",
     highlights: [
       "Extensão Chrome (Manifest V3) de candidatura automática no LinkedIn, Gupy, Indeed e Glassdoor",
@@ -158,6 +160,8 @@ export const projects = [
   {
     name: "HireMatch",
     tag: "B2B · FCVC",
+    url: "https://www.hirematch.com.br/",
+    urlLabel: "www.hirematch.com.br",
     text: "Plataforma para consultorias de recolocação: a IA busca vagas para cada assessorado, o painel de empresas organiza o trabalho dos consultores e uma extensão coleta vagas do LinkedIn e do Glassdoor.",
     stack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "IA generativa", "Extensão Chrome"],
   },
@@ -190,8 +194,7 @@ export const projects = [
   },
   {
     name: "Headhunters Matching",
-    tag: "FCVC · nov/2026 – atual",
-    status: "Em desenvolvimento",
+    tag: "FCVC · nov/2026 – dez/2026",
     text: "Plataforma que conecta profissionais a headhunters: importa planilhas de headhunters, interpreta currículos em PDF/DOCX com IA (Anthropic, com fallback determinístico) e calcula um score de 0 a 100 em 7 critérios ponderados, com embeddings OpenAI e pgvector.",
     stack: ["FastAPI", "PostgreSQL", "pgvector", "Redis/Celery", "Anthropic", "OpenAI", "Next.js 15", "React 19", "TypeScript", "Tailwind", "TanStack Query", "Zustand", "Zod"],
   },

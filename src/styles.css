@@ -633,6 +633,22 @@ h3 {
   place-items: center;
 }
 
+/* destaque com print: imagem no topo, larga, e o texto embaixo (o card é alto por causa da lista) */
+.project--featured.project--media {
+  display: flex;
+  flex-direction: column;
+}
+
+.project--featured.project--media .project__shot {
+  margin: 10px 10px 0;
+}
+
+.project--featured.project--media .project__shot img {
+  max-height: 360px;
+  object-fit: cover;
+  object-position: top;
+}
+
 .project__shot {
   margin: 10px 10px 0;
   padding: 10px;
